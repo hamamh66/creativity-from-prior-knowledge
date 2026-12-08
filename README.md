@@ -71,7 +71,9 @@ The repository contains no participant data. The hypotheses and the study remain
 
 ## Citation
 
-See `CITATION.cff`.
+Hamam, H. (2026). *Creativity from prior knowledge: evidence framework, illustrative cases and study materials* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24988771
+
+See also `CITATION.cff`.
 
 ## License
 

@@ -9,5 +9,6 @@ authors:
     affiliation: "Université de Moncton"
 version: "1.0.0"
 date-released: "2026-12-08"
+doi: "10.5281/zenodo.24988771"
 license: MIT
 repository-code: "https://github.com/hamamh66/creativity-from-prior-knowledge"
