@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Creativity from prior knowledge: evidence framework, illustrative cases and study materials"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+    affiliation: "Université de Moncton"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/hamamh66/creativity-from-prior-knowledge"

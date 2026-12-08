@@ -1,0 +1,10 @@
+{
+  "title": "Creativity from prior knowledge: evidence framework, illustrative cases and study materials",
+  "upload_type": "software",
+  "description": "Companion materials for an evidence framework on how creative contributions are attributed when people solve problems with generative AI: two exact fair-bit sampling constructions with exhaustive verification, the framework tables in machine-readable form, and the scripted stimuli, response form and scoring script for a contribution-trace study. The archive contains no participant data.",
+  "creators": [
+    {"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}
+  ],
+  "license": "MIT",
+  "keywords": ["human-AI interaction", "generative artificial intelligence", "creativity", "creative attribution", "provenance", "exact sampling"]
+}

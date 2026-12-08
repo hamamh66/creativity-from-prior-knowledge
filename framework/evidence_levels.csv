@@ -1,0 +1,5 @@
+evidence_type,what_is_observed,claims_supported,claims_left_open
+Artifact assessment,"Properties of the product: validity, constraint satisfaction, rated originality and usefulness",Claims about the product,"Who or what produced it, by which process, and with what prior exposure"
+Behavioral transfer,Performance on structurally related tasks without the original assistance,Claims about the scope of a demonstrated ability,The mechanism that produces the ability
+Causal intervention,Change in an outcome after a proposed dependency is manipulated,Claims about the manipulated dependency,Dependencies that were not manipulated
+Provenance record,"Sources, suggestions, edits and verification steps in a session",Claims about observable contributions in the recorded session,Exposure before the session and the reasons behind a step

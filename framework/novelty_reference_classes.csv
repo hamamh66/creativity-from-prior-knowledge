@@ -1,0 +1,5 @@
+reference_class,question,required_evidence
+Supplied sources,Is an equivalent result explicit in the packet?,Versioned packet and equivalence-aware source review
+Generating agent or system,Was the result previously available to the producer?,Exposure evidence across the defined system boundary
+Scientific record,Was an equivalent contribution already known?,Prior-art investigation and domain assessment
+Domain of evaluation,"Is the result valuable, relevant or surprising?",Declared criteria and competent assessment

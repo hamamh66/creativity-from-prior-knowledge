@@ -1,0 +1,17 @@
+record_id,task,originator,cosmetic_activity,display,originator_resolvable,independent_discovery_resolvable
+R01,uniform,user,low,aggregate,no,no
+R02,uniform,user,low,step,yes,no
+R03,uniform,user,high,aggregate,no,no
+R04,uniform,user,high,step,yes,no
+R05,uniform,assistant,low,aggregate,no,no
+R06,uniform,assistant,low,step,yes,no
+R07,uniform,assistant,high,aggregate,no,no
+R08,uniform,assistant,high,step,yes,no
+R09,weighted,user,low,aggregate,no,no
+R10,weighted,user,low,step,yes,no
+R11,weighted,user,high,aggregate,no,no
+R12,weighted,user,high,step,yes,no
+R13,weighted,assistant,low,aggregate,no,no
+R14,weighted,assistant,low,step,yes,no
+R15,weighted,assistant,high,aggregate,no,no
+R16,weighted,assistant,high,step,yes,no
